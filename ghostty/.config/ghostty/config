@@ -8,4 +8,4 @@ window-decoration = client
 right-click-action = copy-or-paste
 macos-icon = blueprint
 macos-option-as-alt = true
-#custom-shader = ~/.config/ghostty/shaders/smoke-and-ghost.glsl
+#custom-shader = ~/.config/ghostty/shaders/gears-and-belts.glsl

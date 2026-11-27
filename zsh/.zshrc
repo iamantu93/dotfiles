@@ -170,3 +170,8 @@ fi
 
 # Mole shell completion
 if output="$(mole completion zsh 2>/dev/null)"; then eval "$output"; fi
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/antu/.lmstudio/bin"
+# End of LM Studio CLI section
+
